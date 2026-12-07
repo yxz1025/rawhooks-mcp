@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rawhooks": {
+      "url": "https://rawhooks.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RAWHOOKS_API_KEY}"
+      }
+    }
+  }
+}

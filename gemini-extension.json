@@ -1,0 +1,13 @@
+{
+  "name": "rawhooks",
+  "version": "1.0.0",
+  "description": "Search human-reviewed 9:16 iPhone UGC video hooks, viral TikTok Shop formats, and export unique SHA-256 deduplicated 1080p masters.",
+  "mcpServers": {
+    "rawhooks": {
+      "httpUrl": "https://rawhooks.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RAWHOOKS_API_KEY}"
+      }
+    }
+  }
+}

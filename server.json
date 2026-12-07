@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yxz1025/rawhooks-mcp",
+  "description": "Unpolished 9:16 iPhone UGC video hooks and TikTok viral formats with unique SHA-256 exports.",
+  "repository": {
+    "url": "https://github.com/yxz1025/rawhooks-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://rawhooks.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rawhooks.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer token (Bearer <RAWHOOKS_API_KEY>) for unique 1080p master exports via get_unique_download_url",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
